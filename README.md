@@ -17,6 +17,7 @@ How to Calculate GPA
 For example:  
 ```shell
 admin@computer$  gpa_calculation
+----> To quit entering grades, enter a blank line.
 Enter a letter grade and hours for a course with its year and semester: A 3 FALL 2025
 Enter a letter grade and hours for a course with its year and semester: B 2 FALL 2025
 Enter a letter grade and hours for a course with its year and semester: B 3 FALL 2025
