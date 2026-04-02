@@ -60,3 +60,4 @@ Overall GPA: 3.353
 - [ ] Does my program satisfy the requirements listed above?
 - [ ] If I run the program with an A 3 SPRING 2025, B 3 SPRING 2025, and C 3 SPRING 2025, is the GPA for SPRING 2025 3.0? Is an A with 3 credit hours and a B with 2 credit hours GPA average calculated to 3.600?
 - [ ] Did I account for abnormal user input? (or rather, will my program break if someone enters "}[v'34243inm sPrInG 1111" as a grade and course hours?) (What years should be valid?)
+- [ ] Does my program work when the users immediately quits entering grades without entering any?
